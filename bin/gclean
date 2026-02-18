@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# delete merged local branches
+git branch --merged | grep -vE '^\*|main|master' | xargs -r git branch -d
