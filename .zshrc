@@ -9,5 +9,7 @@ setopt HIST_IGNORE_DUPS
 autoload -Uz compinit && compinit
 
 source ~/dotfiles/aliases.zsh
+source ~/dotfiles/functions.zsh
+source ~/dotfiles/path.zsh
 
 PROMPT='%F{blue}%n%f %F{green}%~%f %# '
