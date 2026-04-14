@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# quick repo stats
+git shortlog -sn --all
+git count-objects -vH
